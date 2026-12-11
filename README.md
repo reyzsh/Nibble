@@ -137,7 +137,7 @@ The frontend is publicly accessible through GitHub Pages. Backend services are i
 
 Suggestions and improvements are welcome through GitHub issues and pull requests.
 
-## Developer
+## Developers
 
 **Reyaansh Singh**
 
