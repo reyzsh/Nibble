@@ -2,307 +2,262 @@ NIBBLE
 
 Skip the Queue. Grab a Bite.
 
-Explore Website · Report a Bug · Request a Feature
+Live Website · Source Code · Report an Issue
 
 ⸻
 
 Overview
 
-Nibble is a full-stack campus food ordering platform designed to simplify the everyday dining experience for college students.
+Nibble is a full-stack campus food ordering platform designed to digitize and streamline the campus dining experience.
 
-The platform bridges the gap between students and campus food vendors by providing a digital environment where users can explore food menus, manage their carts, place orders, and initiate online payments without standing in long queues.
+The application enables students to browse food menus, manage their shopping carts, place orders, and complete digital payments through an intuitive web interface.
 
-Built with simplicity, accessibility, and scalability in mind, Nibble aims to modernize traditional campus food ordering through technology.
+By integrating modern web technologies, backend services, and digital payment solutions, Nibble provides a convenient alternative to traditional food ordering systems, reducing unnecessary waiting times and improving operational efficiency.
 
-The Problem
+Project Objectives
 
-College students frequently encounter challenges when ordering food on campus:
+* Digitize the traditional campus food ordering process.
+* Reduce long queues and unnecessary waiting times.
+* Provide a seamless and intuitive ordering experience.
+* Integrate digital payment processing.
+* Simplify administrative and order management operations.
 
-* Long queues during lunch breaks.
-* Limited time between lectures.
-* Lack of digital menu accessibility.
-* Inefficient manual order management.
-* Limited online payment options.
+Live Website
 
-Nibble addresses these challenges by introducing a centralized digital food ordering experience.
+Visit: https://reyzsh.github.io/Nibble/
 
-Features
+Key Features
 
-Student Experience
+User Experience
 
 * User login and registration interface.
-* Categorized food menus.
-* Interactive shopping cart.
-* Dynamic quantity and price calculation.
+* Interactive and categorized food menus.
+* Dynamic shopping cart management.
+* Automatic quantity and price calculation.
 * Streamlined checkout experience.
-* Razorpay payment integration.
-* User-friendly navigation.
+* Responsive and intuitive user interface.
+* Seamless navigation across application pages.
+
+Payment Processing
+
+* Razorpay payment gateway integration.
+* Backend payment order creation.
+* Server-side payment verification.
+* Digital checkout functionality.
+* Transaction processing.
 
 Administration
 
 * Administrative dashboard.
 * Centralized order management.
-* Monitoring of customer orders.
+* Customer order monitoring.
 * Simplified order processing.
 
-Backend
+Backend Services
 
-* REST-style API architecture.
-* Express.js server.
-* Razorpay order creation and payment verification integration.
-* Email notification support using Nodemailer.
-* Environment-based credential configuration.
-* Static frontend asset serving.
+* Node.js and Express.js server architecture.
+* REST-style API endpoints.
+* Email notification integration using Nodemailer.
+* Environment-based credential management.
+* Client-server communication.
+* Static asset management.
 
 Technology Stack
 
-Technology	Purpose
+Technology	Implementation
 HTML5	Application structure
-CSS3	Styling and interface design
-JavaScript	Client-side functionality
-Node.js	Backend runtime
-Express.js	Server and API development
-Razorpay	Online payment processing
-Nodemailer	Email notification support
+CSS3	User interface and responsive design
+JavaScript	Client-side logic and interactivity
+Node.js	Server-side runtime
+Express.js	Backend framework and API development
+Razorpay	Digital payment gateway
+Nodemailer	Email notification services
 Dotenv	Environment configuration
-Git & GitHub	Version control
-GitHub Pages	Frontend hosting
+Git	Version control
+GitHub	Source code management
+GitHub Pages	Frontend deployment
 
 System Architecture
 
-            Student / Administrator
-                       |
-                       v
-              Web Application
-           HTML, CSS, JavaScript
-                       |
-                       v
-               REST-style API
-                       |
-                       v
-            Node.js + Express.js
-                /            \
-               v              v
-         Razorpay API      Nodemailer
-           Payments      Notifications
+┌─────────────────────────────┐
+│   Student / Administrator   │
+└──────────────┬──────────────┘
+               │
+               ▼
+┌─────────────────────────────┐
+│      Frontend Interface     │
+│    HTML · CSS · JavaScript  │
+└──────────────┬──────────────┘
+               │
+               ▼
+┌─────────────────────────────┐
+│         Backend API         │
+│     Node.js · Express.js    │
+└────────┬───────────┬────────┘
+         │           │
+         ▼           ▼
+┌─────────────┐ ┌─────────────┐
+│  Razorpay   │ │ Nodemailer  │
+│  Payments   │ │    Email    │
+└─────────────┘ └─────────────┘
 
-The frontend handles user interaction, while the backend manages application logic, order processing, and third-party service integration.
+Nibble follows a client-server architecture that separates frontend presentation from backend application logic and third-party service integrations.
 
 Project Structure
 
 Nibble/
 │
-├── docs/                  # Frontend publishing files
-├── public/                # Application frontend
-│   ├── index.html
-│   ├── script.js
-│   ├── style.css
-│   └── ...
-│
+├── docs/                  # Frontend deployment files
+├── public/                # Frontend application assets
 ├── test/                  # Testing resources
-├── server.js              # Backend application
+├── server.js              # Express backend server
 ├── package.json           # Project dependencies
-├── package-lock.json
-├── .env.example           # Environment template
-├── .gitignore
-├── RAZORPAY_SETUP.md      # Payment configuration
-├── LICENSE
-└── README.md
+├── package-lock.json      # Dependency lock file
+├── .env.example           # Environment configuration
+├── .gitignore             # Git exclusions
+├── RAZORPAY_SETUP.md      # Payment documentation
+├── LICENSE                # Project license
+└── README.md              # Project documentation
 
-Getting Started
+Application Workflow
+
+Launch Nibble
+      │
+      ▼
+Login / Registration
+      │
+      ▼
+Browse Food Menu
+      │
+      ▼
+Add Items to Cart
+      │
+      ▼
+Review Order
+      │
+      ▼
+Proceed to Checkout
+      │
+      ▼
+Razorpay Payment
+      │
+      ▼
+Payment Verification
+      │
+      ▼
+Order Processing
+
+Local Installation
 
 Prerequisites
-
-Ensure the following tools are installed:
 
 * Node.js
 * npm
 * Git
-* A modern web browser
-* A Razorpay account for payment testing
+* Modern web browser
+* Razorpay API credentials
 
-1. Clone the Repository
+Clone the Repository
 
 git clone https://github.com/Reyzsh/Nibble.git
 
-2. Navigate to the Project
+Navigate to the Project Directory
 
 cd Nibble
 
-3. Install Dependencies
+Install Dependencies
 
 npm install
 
-4. Configure Environment Variables
+Configure Environment Variables
 
 Create a .env file in the root directory using .env.example as a reference.
 
 PORT=3000
-RAZORPAY_KEY_ID=your_razorpay_key_id
-RAZORPAY_KEY_SECRET=your_razorpay_key_secret
+RAZORPAY_KEY_ID=your_key_id
+RAZORPAY_KEY_SECRET=your_key_secret
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
 SMTP_SECURE=false
-SMTP_USER=your_email@gmail.com
+SMTP_USER=your_email
 SMTP_PASS=your_app_password
-MAIL_FROM=your_email@gmail.com
-PARENT_EMAIL=recipient_email@gmail.com
+MAIL_FROM=your_email
+PARENT_EMAIL=recipient_email
 
-Never expose or commit private API keys, passwords, or environment credentials to a public repository.
-
-5. Start the Application
+Start the Server
 
 npm start
 
-6. Open the Application
-
-Visit the following address in your browser:
+Access the Application
 
 http://localhost:3000
 
-Application Workflow
+Payment Gateway Integration
 
-Open Nibble
-     ↓
-Login / Register
-     ↓
-Browse Food Menu
-     ↓
-Add Items to Cart
-     ↓
-Review Order
-     ↓
-Proceed to Checkout
-     ↓
-Complete Payment
-     ↓
-Verify Payment
-     ↓
-Order Processing
+Nibble integrates Razorpay to facilitate digital payments through a structured transaction workflow.
 
-Payment Integration
+* Backend payment order generation.
+* Razorpay Checkout integration.
+* Payment response handling.
+* Server-side payment signature verification.
+* Transaction validation.
 
-Nibble integrates Razorpay to support digital transactions.
+Payment credentials are managed through environment variables to prevent unnecessary exposure of sensitive information.
 
-The intended payment workflow consists of:
+Security and Configuration
 
-1. The customer selects items and proceeds to checkout.
-2. The backend creates a Razorpay order.
-3. Razorpay Checkout is displayed to the customer.
-4. The customer completes the transaction.
-5. Payment details are returned for server-side verification.
-6. The application processes the verified payment.
+The application follows a structured approach to credential management and payment processing, including:
 
-For detailed configuration instructions, refer to RAZORPAY_SETUP.md.
+* Environment-based API credential management.
+* Server-side payment verification.
+* Separation of frontend and backend logic.
+* Exclusion of sensitive configuration files from version control.
 
-Use Razorpay test credentials during development.
+Technical Highlights
 
-Security Considerations
-
-Nibble incorporates environment-based credential management and server-side payment verification logic.
-
-Before production deployment, the following should be implemented or thoroughly validated:
-
-* Secure user authentication.
-* Password hashing and protected sessions.
-* Role-based access control.
-* Server-side input validation.
-* Server-side price calculation.
-* HTTPS-encrypted communication.
-* API rate limiting.
-* Payment signature verification.
-* Secure database storage.
-* Protection against unauthorized administrative access.
+* Full-stack web application development.
+* REST-style API design and implementation.
+* Third-party payment gateway integration.
+* Server-side transaction verification.
+* Automated email notification services.
+* Dynamic client-side state management.
+* Responsive web interface development.
+* Environment configuration and dependency management.
+* Git-based version control and web deployment.
 
 Deployment
 
-Frontend
+The frontend application is publicly accessible through GitHub Pages, with backend services powered by Node.js and Express.js.
 
-The frontend publishing URL is:
+Live Application: https://reyzsh.github.io/Nibble/
 
-https://reyzsh.github.io/Nibble/
-
-Backend
-
-The Node.js backend can be deployed using cloud hosting platforms such as:
-
-* Render
-* Railway
-* Fly.io
-* AWS
-
-GitHub Pages supports static frontend hosting only. Backend-dependent functionality, including payment processing and email notifications, requires a separately running backend server.
-
-Development Roadmap
-
-* [x]	Core frontend development
-* [x]	Food menu interface
-* [x]	Shopping cart functionality
-* [x]	Node.js and Express.js backend
-* [x]	Razorpay integration
-* [x]	Email notification integration
-* [x]	Basic administrative interface
-* [ ]	Production backend deployment
-* [ ]	Persistent database integration
-* [ ]	Secure authentication and authorization
-* [ ]	Real-time order tracking
-* [ ]	Dedicated vendor dashboard
-* [ ]	Estimated preparation time
-* [ ]	Order history
-* [ ]	Customer ratings and reviews
-* [ ]	Promotional offers and discount coupons
-* [ ]	Multi-campus support
-* [ ]	Progressive Web App support
-
-Future Vision
-
-Nibble aims to evolve beyond a conventional campus food ordering application into a comprehensive campus dining ecosystem.
-
-Future development will focus on improving vendor operations, reducing student waiting times, introducing intelligent food recommendations, enabling real-time order updates, and expanding accessibility across multiple educational institutions.
-
-The long-term vision is to create a reliable, scalable, and student-centric digital dining platform.
+Source Repository: https://github.com/Reyzsh/Nibble
 
 Contributing
 
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
+Contributions and constructive suggestions are welcome.
 
 git checkout -b feature/your-feature
-
-3. Commit your changes.
-
+git add .
 git commit -m "Add new feature"
-
-4. Push the branch.
-
 git push origin feature/your-feature
 
-5. Open a pull request.
-
-Bug Reports
-
-If you encounter any issues or have suggestions for improving Nibble, please open an issue through the GitHub Issues section.
+Submit a pull request to propose changes.
 
 License
 
-This project is distributed under the MIT License.
-
-See the LICENSE file for additional information.
+This project is distributed under the MIT License. Refer to the LICENSE file for additional information.
 
 Developer
 
 Reyaansh Singh
 
-Computer Science Student | Developer
+Computer Science Engineering Student | Software Developer
 
-GitHub Profile
+GitHub
 
 ⸻
 
 NIBBLE — Making every campus bite effortless.
 
-If you find this project interesting, consider giving the repository a ⭐.
-
-Copyright © 2026 Nibble. Built for students, by students.
+Copyright © 2026 Nibble.
