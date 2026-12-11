@@ -139,9 +139,13 @@ Suggestions and improvements are welcome through GitHub issues and pull requests
 
 ## Developer
 
-**Reyaansh Singh** — Computer Science Engineering Student | Software Developer
+**Reyaansh Singh**
 
 [GitHub Profile](https://github.com/Reyzsh)
+
+**Riddhima Singh**
+
+[GitHub Profile](https://github.com/SinghRiddhima)
 
 ---
 
